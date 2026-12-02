@@ -1,0 +1,9 @@
+name: dispatch-test
+on:
+  repository_dispatch:
+    types: [ado-push]
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "dispatch received"
